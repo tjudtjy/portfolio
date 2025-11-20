@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 | 天津大学 - Java后端开发</title>
+    <!-- 引入 Tailwind CSS (通过CDN，无需配置) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入谷歌字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans SC', sans-serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- 顶部导航 -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="font-bold text-xl text-indigo-600">TJU Dev</div>
+                <div class="space-x-6 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-indigo-600 transition">关于</a>
+                    <a href="#skills" class="hover:text-indigo-600 transition">技术栈</a>
+                    <a href="#projects" class="hover:text-indigo-600 transition">项目经历</a>
+                    <a href="#contact" class="hover:text-indigo-600 transition">联系我</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 个人简介 Header -->
+    <header id="about" class="pt-32 pb-20 px-4 text-center bg-gradient-to-b from-indigo-50 to-slate-50">
+        <div class="max-w-3xl mx-auto">
+            <div class="inline-block p-1 rounded-full bg-indigo-100 mb-6">
+                <span class="px-3 py-1 text-xs font-bold text-indigo-700 tracking-wide uppercase">Looking for Opportunities</span>
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 mb-6">
+                你好，我是 <span class="text-indigo-600">Your Name</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-8 leading-relaxed">
+                天津大学 2025届 本科生<br>
+                专注于 <strong>Java 后端开发</strong> 与 <strong>高并发系统架构</strong>
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="https://github.com/你的用户名" target="_blank" class="px-6 py-3 bg-slate-900 text-white rounded-lg font-medium hover:bg-slate-800 transition shadow-lg shadow-slate-900/20">
+                    GitHub 主页
+                </a>
+                <a href="mailto:你的邮箱" class="px-6 py-3 bg-white text-slate-900 border border-slate-200 rounded-lg font-medium hover:bg-slate-50 transition">
+                    下载简历
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 技术栈 Skills -->
+    <section id="skills" class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">核心技术栈</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 核心基础 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <h3 class="text-lg font-bold mb-4 text-indigo-600">Java 核心 & 框架</h3>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• Java SE (JUC, JVM, IO)</li>
+                        <li>• Spring Boot / Spring Cloud</li>
+                        <li>• MyBatis / MyBatis-Plus</li>
+                        <li>• Netty 网络编程</li>
+                    </ul>
+                </div>
+                <!-- 数据库与中间件 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <h3 class="text-lg font-bold mb-4 text-indigo-600">数据库 & 中间件</h3>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• MySQL (索引优化, 锁机制)</li>
+                        <li>• Redis (缓存一致性, 集群)</li>
+                        <li>• RabbitMQ / Kafka</li>
+                        <li>• Elasticsearch</li>
+                    </ul>
+                </div>
+                <!-- 运维与工具 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100">
+                    <h3 class="text-lg font-bold mb-4 text-indigo-600">DevOps & 工具</h3>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• Git / Maven / Gradle</li>
+                        <li>• Docker / Basic K8s</li>
+                        <li>• Linux Shell Scripting</li>
+                        <li>• Nginx 配置</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目经历 Projects -->
+    <section id="projects" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">精选项目</h2>
+            <div class="space-y-12">
+                
+                <!-- 项目 1 -->
+                <div class="flex flex-col md:flex-row bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+                    <div class="md:w-1/3 bg-slate-200 flex items-center justify-center p-10">
+                        <!-- 这里可以用你的架构图替换 -->
+                        <div class="text-slate-400 font-bold text-2xl">Architecture<br>Diagram</div>
+                    </div>
+                    <div class="p-8 md:w-2/3">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-slate-900">高并发电商秒杀系统</h3>
+                            <span class="px-3 py-1 bg-green-100 text-green-700 rounded-full text-xs font-bold">Spring Cloud</span>
+                        </div>
+                        <p class="text-slate-600 mb-6 text-sm leading-relaxed">
+                            基于微服务架构设计的秒杀系统。解决了高并发下的超卖、缓存击穿等问题。
+                            <br><br>
+                            <strong>核心难点：</strong><br>
+                            1. 使用 <strong>Redis Lua 脚本</strong> 实现库存预扣减。<br>
+                            2. 引入 <strong>RabbitMQ</strong> 进行流量削峰填谷，异步处理订单。<br>
+                            3. 使用 <strong>Sentinel</strong> 实现服务限流与熔断降级。
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-sm font-bold text-indigo-600 hover:underline">查看源码 →</a>
+                            <a href="#" class="text-sm font-bold text-slate-500 hover:underline">设计文档 →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 项目 2 -->
+                <div class="flex flex-col md:flex-row bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-200">
+                    <div class="md:w-1/3 bg-slate-200 flex items-center justify-center p-10">
+                         <div class="text-slate-400 font-bold text-2xl">API<br>Design</div>
+                    </div>
+                    <div class="p-8 md:w-2/3">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-slate-900">RPC 远程调用框架</h3>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-700 rounded-full text-xs font-bold">Netty</span>
+                        </div>
+                        <p class="text-slate-600 mb-6 text-sm leading-relaxed">
+                            手写轻量级 RPC 框架，深入理解网络通信与动态代理。
+                            <br><br>
+                            <strong>技术细节：</strong><br>
+                            1. 基于 <strong>Netty</strong> 实现 NIO 网络通信，自定义协议栈。<br>
+                            2. 使用 <strong>Zookeeper</strong> 作为注册中心实现服务发现。<br>
+                            3. 实现多种负载均衡算法（轮询、随机、一致性哈希）。
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="#" class="text-sm font-bold text-indigo-600 hover:underline">查看源码 →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer id="contact" class="bg-slate-900 text-slate-400 py-12 text-center">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-2xl font-bold text-white mb-6">Let's Connect</h2>
+            <p class="mb-8">欢迎交流技术，或提供工作机会。</p>
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:你的邮箱" class="hover:text-white transition">Email</a>
+                <a href="https://github.com/你的用户名" class="hover:text-white transition">GitHub</a>
+                <a href="#" class="hover:text-white transition">Blog</a>
+            </div>
+            <div class="mt-12 text-xs border-t border-slate-800 pt-8">
+                &copy; 2025 Created by TJU Student. Powered by Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
